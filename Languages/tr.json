@@ -1928,6 +1928,30 @@
       "en": "Is Not",
       "tr": "Değil"
     },
+    "Enum.NpcKindFilterType.Follower": {
+      "en": "Followers",
+      "tr": "Takipçi"
+    },
+    "Enum.NpcKindFilterType.Important": {
+      "en": "Important NPCs",
+      "tr": "Önemli"
+    },
+    "Enum.NpcKindFilterType.NotInGame": {
+      "en": "Not Found in World",
+      "tr": "Dünyada Bulunamadı"
+    },
+    "Enum.NpcKindFilterType.Random": {
+      "en": "Random Spawns",
+      "tr": "Rastgele Oluşum"
+    },
+    "Enum.NpcKindFilterType.Template": {
+      "en": "Uses Another NPC's Face",
+      "tr": "Başka Bir NPC'nin Yüzünü Kullanır"
+    },
+    "Enum.NpcKindFilterType.Unimportant": {
+      "en": "Unimportant NPCs",
+      "tr": "Önemsiz"
+    },
     "Enum.NpcSearchType.ChosenInMod": {
       "en": "Chosen In Mod",
       "tr": "Seçildiği mod"
@@ -1939,6 +1963,10 @@
     "Enum.NpcSearchType.InAppearanceMod": {
       "en": "In Appearance Mod",
       "tr": "Görünüm modunda"
+    },
+    "Enum.NpcSearchType.NpcKind": {
+      "en": "NPC Kind",
+      "tr": "NPC Türü"
     },
     "Enum.NpcSearchType.SelectionState": {
       "en": "Selection State",
@@ -4888,6 +4916,10 @@
       "en": "Error hiding mod: {0}",
       "tr": "Mod gizlenirken hata oluştu: {0}"
     },
+    "Mugshots.Errors.JumpToFaceUser": {
+      "en": "Error jumping to NPC: {0}",
+      "tr": "NPC'ye gidilirken hata: {0}"
+    },
     "Mugshots.Errors.JumpToMod": {
       "en": "Error jumping to mod: {0}",
       "tr": "Moda atlanırken hata oluştu: {0}"
@@ -6053,12 +6085,12 @@
       "tr": "İşaretli portreler için canlı 3B döşeme modunu açın/kapatın (en az 1 seçim gerekir). 3B, onları gömülü 3B görünüm alanlarına dönüştürür; 2B, onları yeniden sabit portrelere çevirir. Karışık bir seçimde düğme gösterilen durumu uygular."
     },
     "Npcs.Nav.BackTooltip": {
-      "en": "Go to previously viewed NPC (Alt+Left)",
-      "tr": "Daha önce görüntülenen NPC'ye git (Alt+Sol)"
+      "en": "Go back (Alt+Left or the mouse's back button)",
+      "tr": "Geri git (Alt+Sol veya farenin geri düğmesi)"
     },
     "Npcs.Nav.ForwardTooltip": {
-      "en": "Go to next viewed NPC (Alt+Right)",
-      "tr": "Sonraki görüntülenen NPC'ye git (Alt+Sağ)"
+      "en": "Go forward (Alt+Right or the mouse's forward button)",
+      "tr": "İleri git (Alt+Sağ veya farenin ileri düğmesi)"
     },
     "Npcs.Nav.NextTooltip": {
       "en": "Next NPC in list (Alt+Down)",
@@ -6271,6 +6303,14 @@
     "Npcs.Search.NotTooltip": {
       "en": "Unchecked: keep NPCs matching this filter.\nChecked: keep NPCs that do NOT match it.",
       "tr": "İşaretsiz: bu filtreyle eşleşen NPC'leri tut.\nİşaretli: bu filtreyle eşleşMEYEN NPC'leri tut."
+    },
+    "Npcs.Search.NpcKindSorting": {
+      "en": "Sorting NPCs...",
+      "tr": "NPC'ler sınıflandırılıyor..."
+    },
+    "Npcs.Search.NpcKindTooltip": {
+      "en": "Filter by NPC kind",
+      "tr": "NPC türüne göre filtrele"
     },
     "Npcs.Search.RaceTooltip": {
       "en": "Filter by race Name or EditorID. Append ~ for an exact match (e.g. NordRace~).",
@@ -6496,6 +6536,14 @@
       "en": "Select this mugshot to apply this version of {0}'s appearance to {1}.",
       "tr": "{0} görünümünün bu sürümünü {1} NPC'sine uygulamak için bu portreyi seçin."
     },
+    "Npcs.Tile.UsedByTooltip": {
+      "en": "Used by {0}: {1}",
+      "tr": "{0} NPC kullanıyor: {1}"
+    },
+    "Npcs.Tile.UsedByTooltipOverflow": {
+      "en": "Used by {0}: {1}, and {2} more",
+      "tr": "{0} NPC kullanıyor: {1} ve {2} tane daha"
+    },
     "Npcs.TileMenu.AddToFavorites": {
       "en": "Add to Favorites",
       "tr": "Favorilere ekle"
@@ -6519,6 +6567,10 @@
     "Npcs.TileMenu.HideAllFromThisMod": {
       "en": "Hide All From This Mod",
       "tr": "Bu moddakilerin tümünü gizle"
+    },
+    "Npcs.TileMenu.JumpToFaceUsers": {
+      "en": "Jump to NPC Using This Face ({0})",
+      "tr": "Bu yüzü kullanan NPC'ye atla ({0})"
     },
     "Npcs.TileMenu.JumpToMod": {
       "en": "Jump to Mod",

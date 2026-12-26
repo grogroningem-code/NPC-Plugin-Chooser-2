@@ -1928,6 +1928,30 @@
       "en": "Is Not",
       "tr": "ไม่ใช่"
     },
+    "Enum.NpcKindFilterType.Follower": {
+      "en": "Followers",
+      "tr": "ผู้ติดตาม"
+    },
+    "Enum.NpcKindFilterType.Important": {
+      "en": "Important NPCs",
+      "tr": "สำคัญ"
+    },
+    "Enum.NpcKindFilterType.NotInGame": {
+      "en": "Not Found in World",
+      "tr": "ไม่พบในโลกของเกม"
+    },
+    "Enum.NpcKindFilterType.Random": {
+      "en": "Random Spawns",
+      "tr": "สุ่มเกิด"
+    },
+    "Enum.NpcKindFilterType.Template": {
+      "en": "Uses Another NPC's Face",
+      "tr": "ใช้ใบหน้าของ NPC อื่น"
+    },
+    "Enum.NpcKindFilterType.Unimportant": {
+      "en": "Unimportant NPCs",
+      "tr": "ทั่วไป"
+    },
     "Enum.NpcSearchType.ChosenInMod": {
       "en": "Chosen In Mod",
       "tr": "เลือกในม็อด"
@@ -1939,6 +1963,10 @@
     "Enum.NpcSearchType.InAppearanceMod": {
       "en": "In Appearance Mod",
       "tr": "อยู่ในม็อดรูปลักษณ์"
+    },
+    "Enum.NpcSearchType.NpcKind": {
+      "en": "NPC Kind",
+      "tr": "ประเภท NPC"
     },
     "Enum.NpcSearchType.SelectionState": {
       "en": "Selection State",
@@ -4888,6 +4916,10 @@
       "en": "Error hiding mod: {0}",
       "tr": "เกิดข้อผิดพลาดในการซ่อนม็อด: {0}"
     },
+    "Mugshots.Errors.JumpToFaceUser": {
+      "en": "Error jumping to NPC: {0}",
+      "tr": "เกิดข้อผิดพลาดในการข้ามไปยัง NPC: {0}"
+    },
     "Mugshots.Errors.JumpToMod": {
       "en": "Error jumping to mod: {0}",
       "tr": "เกิดข้อผิดพลาดในการข้ามไปยังม็อด: {0}"
@@ -6053,12 +6085,12 @@
       "tr": "สลับโหมดไทล์ 3D แบบสดสำหรับภาพใบหน้าที่ทำเครื่องหมาย (ต้องเลือกอย่างน้อย 1 ภาพ) 3D เปลี่ยนเป็นวิวพอร์ต 3D ที่ฝังอยู่ 2D เปลี่ยนกลับเป็นภาพใบหน้าแบบภาพนิ่ง หากเลือกแบบผสม ปุ่มจะใช้สถานะที่แสดงอยู่"
     },
     "Npcs.Nav.BackTooltip": {
-      "en": "Go to previously viewed NPC (Alt+Left)",
-      "tr": "ไปยัง NPC ที่ดูก่อนหน้า (Alt+ซ้าย)"
+      "en": "Go back (Alt+Left or the mouse's back button)",
+      "tr": "ย้อนกลับ (Alt+ซ้าย หรือปุ่มย้อนกลับของเมาส์)"
     },
     "Npcs.Nav.ForwardTooltip": {
-      "en": "Go to next viewed NPC (Alt+Right)",
-      "tr": "ไปยัง NPC ที่ดูถัดไป (Alt+ขวา)"
+      "en": "Go forward (Alt+Right or the mouse's forward button)",
+      "tr": "ไปข้างหน้า (Alt+ขวา หรือปุ่มไปข้างหน้าของเมาส์)"
     },
     "Npcs.Nav.NextTooltip": {
       "en": "Next NPC in list (Alt+Down)",
@@ -6271,6 +6303,14 @@
     "Npcs.Search.NotTooltip": {
       "en": "Unchecked: keep NPCs matching this filter.\nChecked: keep NPCs that do NOT match it.",
       "tr": "ไม่เลือก: เก็บ NPC ที่ตรงกับตัวกรองนี้\nเลือก: เก็บ NPC ที่ไม่ตรงกับตัวกรองนี้"
+    },
+    "Npcs.Search.NpcKindSorting": {
+      "en": "Sorting NPCs...",
+      "tr": "กำลังจัดหมวดหมู่ NPC..."
+    },
+    "Npcs.Search.NpcKindTooltip": {
+      "en": "Filter by NPC kind",
+      "tr": "กรองตามประเภท NPC"
     },
     "Npcs.Search.RaceTooltip": {
       "en": "Filter by race Name or EditorID. Append ~ for an exact match (e.g. NordRace~).",
@@ -6496,6 +6536,14 @@
       "en": "Select this mugshot to apply this version of {0}'s appearance to {1}.",
       "tr": "เลือกภาพใบหน้านี้เพื่อนำรูปลักษณ์ของ {0} เวอร์ชันนี้ไปใช้กับ {1}"
     },
+    "Npcs.Tile.UsedByTooltip": {
+      "en": "Used by {0}: {1}",
+      "tr": "ใช้งานโดย {0}: {1}"
+    },
+    "Npcs.Tile.UsedByTooltipOverflow": {
+      "en": "Used by {0}: {1}, and {2} more",
+      "tr": "ใช้งานโดย {0}: {1} และอีก {2}"
+    },
     "Npcs.TileMenu.AddToFavorites": {
       "en": "Add to Favorites",
       "tr": "เพิ่มในรายการโปรด"
@@ -6519,6 +6567,10 @@
     "Npcs.TileMenu.HideAllFromThisMod": {
       "en": "Hide All From This Mod",
       "tr": "ซ่อนทั้งหมดจากม็อดนี้"
+    },
+    "Npcs.TileMenu.JumpToFaceUsers": {
+      "en": "Jump to NPC Using This Face ({0})",
+      "tr": "ข้ามไปยัง NPC ที่ใช้ใบหน้านี้ ({0})"
     },
     "Npcs.TileMenu.JumpToMod": {
       "en": "Jump to Mod",

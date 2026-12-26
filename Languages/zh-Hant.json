@@ -1928,6 +1928,30 @@
       "en": "Is Not",
       "tr": "不是"
     },
+    "Enum.NpcKindFilterType.Follower": {
+      "en": "Followers",
+      "tr": "隨從"
+    },
+    "Enum.NpcKindFilterType.Important": {
+      "en": "Important NPCs",
+      "tr": "重要"
+    },
+    "Enum.NpcKindFilterType.NotInGame": {
+      "en": "Not Found in World",
+      "tr": "未在世界中找到"
+    },
+    "Enum.NpcKindFilterType.Random": {
+      "en": "Random Spawns",
+      "tr": "隨機生成"
+    },
+    "Enum.NpcKindFilterType.Template": {
+      "en": "Uses Another NPC's Face",
+      "tr": "使用其他 NPC 的臉部"
+    },
+    "Enum.NpcKindFilterType.Unimportant": {
+      "en": "Unimportant NPCs",
+      "tr": "普通"
+    },
     "Enum.NpcSearchType.ChosenInMod": {
       "en": "Chosen In Mod",
       "tr": "已選模組"
@@ -1939,6 +1963,10 @@
     "Enum.NpcSearchType.InAppearanceMod": {
       "en": "In Appearance Mod",
       "tr": "所在外觀模組"
+    },
+    "Enum.NpcSearchType.NpcKind": {
+      "en": "NPC Kind",
+      "tr": "NPC 類型"
     },
     "Enum.NpcSearchType.SelectionState": {
       "en": "Selection State",
@@ -4888,6 +4916,10 @@
       "en": "Error hiding mod: {0}",
       "tr": "隱藏模組時發生錯誤：{0}"
     },
+    "Mugshots.Errors.JumpToFaceUser": {
+      "en": "Error jumping to NPC: {0}",
+      "tr": "跳轉到 NPC 時發生錯誤：{0}"
+    },
     "Mugshots.Errors.JumpToMod": {
       "en": "Error jumping to mod: {0}",
       "tr": "跳到模組時發生錯誤：{0}"
@@ -6053,12 +6085,12 @@
       "tr": "為勾選的頭像切換即時 3D 圖塊模式（需勾選 1 張以上）。3D 將其變為嵌入式 3D 檢視區；2D 將其變回靜態頭像。勾選項目狀態不一致時，按鈕會套用其顯示的狀態。"
     },
     "Npcs.Nav.BackTooltip": {
-      "en": "Go to previously viewed NPC (Alt+Left)",
-      "tr": "前往上一個檢視過的 NPC（Alt+左）"
+      "en": "Go back (Alt+Left or the mouse's back button)",
+      "tr": "返回（Alt+左鍵或滑鼠返回鍵）"
     },
     "Npcs.Nav.ForwardTooltip": {
-      "en": "Go to next viewed NPC (Alt+Right)",
-      "tr": "前往下一個檢視過的 NPC（Alt+右）"
+      "en": "Go forward (Alt+Right or the mouse's forward button)",
+      "tr": "前進（Alt+右鍵或滑鼠前進鍵）"
     },
     "Npcs.Nav.NextTooltip": {
       "en": "Next NPC in list (Alt+Down)",
@@ -6271,6 +6303,14 @@
     "Npcs.Search.NotTooltip": {
       "en": "Unchecked: keep NPCs matching this filter.\nChecked: keep NPCs that do NOT match it.",
       "tr": "未勾選：保留符合此篩選的 NPC。\n勾選：保留不符合此篩選的 NPC。"
+    },
+    "Npcs.Search.NpcKindSorting": {
+      "en": "Sorting NPCs...",
+      "tr": "正在分類 NPC..."
+    },
+    "Npcs.Search.NpcKindTooltip": {
+      "en": "Filter by NPC kind",
+      "tr": "依 NPC 類型篩選"
     },
     "Npcs.Search.RaceTooltip": {
       "en": "Filter by race Name or EditorID. Append ~ for an exact match (e.g. NordRace~).",
@@ -6496,6 +6536,14 @@
       "en": "Select this mugshot to apply this version of {0}'s appearance to {1}.",
       "tr": "選擇此頭像，將 {0} 的這一版外觀套用到 {1}。"
     },
+    "Npcs.Tile.UsedByTooltip": {
+      "en": "Used by {0}: {1}",
+      "tr": "正由 {0} 個 NPC 使用：{1}"
+    },
+    "Npcs.Tile.UsedByTooltipOverflow": {
+      "en": "Used by {0}: {1}, and {2} more",
+      "tr": "正由 {0} 個 NPC 使用：{1} 以及另外 {2} 個"
+    },
     "Npcs.TileMenu.AddToFavorites": {
       "en": "Add to Favorites",
       "tr": "加入收藏"
@@ -6519,6 +6567,10 @@
     "Npcs.TileMenu.HideAllFromThisMod": {
       "en": "Hide All From This Mod",
       "tr": "隱藏此模組的全部外觀"
+    },
+    "Npcs.TileMenu.JumpToFaceUsers": {
+      "en": "Jump to NPC Using This Face ({0})",
+      "tr": "跳轉到使用此臉型的 NPC ({0})"
     },
     "Npcs.TileMenu.JumpToMod": {
       "en": "Jump to Mod",

@@ -1928,6 +1928,30 @@
       "en": "Is Not",
       "tr": "Ist nicht"
     },
+    "Enum.NpcKindFilterType.Follower": {
+      "en": "Followers",
+      "tr": "Begleiter"
+    },
+    "Enum.NpcKindFilterType.Important": {
+      "en": "Important NPCs",
+      "tr": "Wichtig"
+    },
+    "Enum.NpcKindFilterType.NotInGame": {
+      "en": "Not Found in World",
+      "tr": "Nicht in der Welt gefunden"
+    },
+    "Enum.NpcKindFilterType.Random": {
+      "en": "Random Spawns",
+      "tr": "Zufälliger Spawn"
+    },
+    "Enum.NpcKindFilterType.Template": {
+      "en": "Uses Another NPC's Face",
+      "tr": "Verwendet das Gesicht eines anderen NPCs"
+    },
+    "Enum.NpcKindFilterType.Unimportant": {
+      "en": "Unimportant NPCs",
+      "tr": "Unwichtig"
+    },
     "Enum.NpcSearchType.ChosenInMod": {
       "en": "Chosen In Mod",
       "tr": "Ausgewählt in Mod"
@@ -1939,6 +1963,10 @@
     "Enum.NpcSearchType.InAppearanceMod": {
       "en": "In Appearance Mod",
       "tr": "In Aussehens-Mod"
+    },
+    "Enum.NpcSearchType.NpcKind": {
+      "en": "NPC Kind",
+      "tr": "NPC-Art"
     },
     "Enum.NpcSearchType.SelectionState": {
       "en": "Selection State",
@@ -4888,6 +4916,10 @@
       "en": "Error hiding mod: {0}",
       "tr": "Fehler beim Ausblenden des Mods: {0}"
     },
+    "Mugshots.Errors.JumpToFaceUser": {
+      "en": "Error jumping to NPC: {0}",
+      "tr": "Fehler beim Springen zum NPC: {0}"
+    },
     "Mugshots.Errors.JumpToMod": {
       "en": "Error jumping to mod: {0}",
       "tr": "Fehler beim Springen zum Mod: {0}"
@@ -6053,12 +6085,12 @@
       "tr": "3D-Kachel-Modus für die markierten Porträts umschalten (mindestens 1 ausgewählt). 3D macht sie zu eingebetteten 3D-Ansichten; 2D macht sie wieder zu statischen Porträts. Bei gemischter Auswahl wendet die Schaltfläche den angezeigten Zustand an."
     },
     "Npcs.Nav.BackTooltip": {
-      "en": "Go to previously viewed NPC (Alt+Left)",
-      "tr": "Zum zuvor angesehenen NPC (Alt+Links)"
+      "en": "Go back (Alt+Left or the mouse's back button)",
+      "tr": "Zurück (Alt+Links oder Zurück-Taste der Maus)"
     },
     "Npcs.Nav.ForwardTooltip": {
-      "en": "Go to next viewed NPC (Alt+Right)",
-      "tr": "Zum nächsten angesehenen NPC (Alt+Rechts)"
+      "en": "Go forward (Alt+Right or the mouse's forward button)",
+      "tr": "Vorwärts (Alt+Rechts oder Vorwärts-Taste der Maus)"
     },
     "Npcs.Nav.NextTooltip": {
       "en": "Next NPC in list (Alt+Down)",
@@ -6271,6 +6303,14 @@
     "Npcs.Search.NotTooltip": {
       "en": "Unchecked: keep NPCs matching this filter.\nChecked: keep NPCs that do NOT match it.",
       "tr": "Nicht aktiviert: NPCs behalten, die diesem Filter entsprechen.\nAktiviert: NPCs behalten, die ihm NICHT entsprechen."
+    },
+    "Npcs.Search.NpcKindSorting": {
+      "en": "Sorting NPCs...",
+      "tr": "NPCs werden sortiert..."
+    },
+    "Npcs.Search.NpcKindTooltip": {
+      "en": "Filter by NPC kind",
+      "tr": "Nach NPC-Art filtern"
     },
     "Npcs.Search.RaceTooltip": {
       "en": "Filter by race Name or EditorID. Append ~ for an exact match (e.g. NordRace~).",
@@ -6496,6 +6536,14 @@
       "en": "Select this mugshot to apply this version of {0}'s appearance to {1}.",
       "tr": "Dieses Porträt auswählen, um diese Version des Aussehens von {0} auf {1} anzuwenden."
     },
+    "Npcs.Tile.UsedByTooltip": {
+      "en": "Used by {0}: {1}",
+      "tr": "Verwendet von {0}: {1}"
+    },
+    "Npcs.Tile.UsedByTooltipOverflow": {
+      "en": "Used by {0}: {1}, and {2} more",
+      "tr": "Verwendet von {0}: {1} und {2} weitere"
+    },
     "Npcs.TileMenu.AddToFavorites": {
       "en": "Add to Favorites",
       "tr": "Zu Favoriten hinzufügen"
@@ -6519,6 +6567,10 @@
     "Npcs.TileMenu.HideAllFromThisMod": {
       "en": "Hide All From This Mod",
       "tr": "Alle aus diesem Mod ausblenden"
+    },
+    "Npcs.TileMenu.JumpToFaceUsers": {
+      "en": "Jump to NPC Using This Face ({0})",
+      "tr": "Zu NPC springen, der dieses Gesicht verwendet ({0})"
     },
     "Npcs.TileMenu.JumpToMod": {
       "en": "Jump to Mod",

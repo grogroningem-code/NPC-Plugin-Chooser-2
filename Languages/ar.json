@@ -1928,6 +1928,30 @@
       "en": "Is Not",
       "tr": "ليس"
     },
+    "Enum.NpcKindFilterType.Follower": {
+      "en": "Followers",
+      "tr": "تابع"
+    },
+    "Enum.NpcKindFilterType.Important": {
+      "en": "Important NPCs",
+      "tr": "مهم"
+    },
+    "Enum.NpcKindFilterType.NotInGame": {
+      "en": "Not Found in World",
+      "tr": "غير موجود في العالم"
+    },
+    "Enum.NpcKindFilterType.Random": {
+      "en": "Random Spawns",
+      "tr": "ظهور عشوائي"
+    },
+    "Enum.NpcKindFilterType.Template": {
+      "en": "Uses Another NPC's Face",
+      "tr": "يستخدم وجه NPC آخر"
+    },
+    "Enum.NpcKindFilterType.Unimportant": {
+      "en": "Unimportant NPCs",
+      "tr": "غير مهم"
+    },
     "Enum.NpcSearchType.ChosenInMod": {
       "en": "Chosen In Mod",
       "tr": "مختار في مود"
@@ -1939,6 +1963,10 @@
     "Enum.NpcSearchType.InAppearanceMod": {
       "en": "In Appearance Mod",
       "tr": "في مود مظهر"
+    },
+    "Enum.NpcSearchType.NpcKind": {
+      "en": "NPC Kind",
+      "tr": "نوع الـ NPC"
     },
     "Enum.NpcSearchType.SelectionState": {
       "en": "Selection State",
@@ -4888,6 +4916,10 @@
       "en": "Error hiding mod: {0}",
       "tr": "خطأ في إخفاء المود: {0}"
     },
+    "Mugshots.Errors.JumpToFaceUser": {
+      "en": "Error jumping to NPC: {0}",
+      "tr": "خطأ في الانتقال إلى NPC: {0}"
+    },
     "Mugshots.Errors.JumpToMod": {
       "en": "Error jumping to mod: {0}",
       "tr": "خطأ في الانتقال إلى المود: {0}"
@@ -6053,12 +6085,12 @@
       "tr": "تبديل وضع بلاطة 3D لصور الوجوه المحددة (يتطلب تحديد 1 أو أكثر). يحوّلها 3D إلى إطارات عرض ثلاثية الأبعاد مضمنة؛ ويعيدها 2D إلى صور وجوه ثابتة. عند تحديد مختلط يطبق الزر الحالة المعروضة."
     },
     "Npcs.Nav.BackTooltip": {
-      "en": "Go to previously viewed NPC (Alt+Left)",
-      "tr": "الانتقال إلى NPC المعروضة سابقًا (Alt+Left)"
+      "en": "Go back (Alt+Left or the mouse's back button)",
+      "tr": "الرجوع (Alt+يسار أو زر الرجوع في الفأرة)"
     },
     "Npcs.Nav.ForwardTooltip": {
-      "en": "Go to next viewed NPC (Alt+Right)",
-      "tr": "الانتقال إلى NPC المعروضة التالية (Alt+Right)"
+      "en": "Go forward (Alt+Right or the mouse's forward button)",
+      "tr": "التقدم (Alt+يمين أو زر التقدم في الفأرة)"
     },
     "Npcs.Nav.NextTooltip": {
       "en": "Next NPC in list (Alt+Down)",
@@ -6271,6 +6303,14 @@
     "Npcs.Search.NotTooltip": {
       "en": "Unchecked: keep NPCs matching this filter.\nChecked: keep NPCs that do NOT match it.",
       "tr": "غير محدد: الإبقاء على NPC المطابقة لعامل التصفية هذا.\nمحدد: الإبقاء على NPC التي لا تطابقه."
+    },
+    "Npcs.Search.NpcKindSorting": {
+      "en": "Sorting NPCs...",
+      "tr": "جارٍ فرز الـ NPCs..."
+    },
+    "Npcs.Search.NpcKindTooltip": {
+      "en": "Filter by NPC kind",
+      "tr": "التصفية حسب نوع الـ NPC"
     },
     "Npcs.Search.RaceTooltip": {
       "en": "Filter by race Name or EditorID. Append ~ for an exact match (e.g. NordRace~).",
@@ -6496,6 +6536,14 @@
       "en": "Select this mugshot to apply this version of {0}'s appearance to {1}.",
       "tr": "حدد صورة الوجه هذه لتطبيق هذه النسخة من مظهر {0} على {1}."
     },
+    "Npcs.Tile.UsedByTooltip": {
+      "en": "Used by {0}: {1}",
+      "tr": "مُستخدم بواسطة {0}: {1}"
+    },
+    "Npcs.Tile.UsedByTooltipOverflow": {
+      "en": "Used by {0}: {1}, and {2} more",
+      "tr": "مُستخدم بواسطة {0}: {1}، و{2} آخرين"
+    },
     "Npcs.TileMenu.AddToFavorites": {
       "en": "Add to Favorites",
       "tr": "إضافة إلى المفضلة"
@@ -6519,6 +6567,10 @@
     "Npcs.TileMenu.HideAllFromThisMod": {
       "en": "Hide All From This Mod",
       "tr": "إخفاء الكل من هذا المود"
+    },
+    "Npcs.TileMenu.JumpToFaceUsers": {
+      "en": "Jump to NPC Using This Face ({0})",
+      "tr": "الانتقال إلى NPC يستخدم هذا الوجه ({0})"
     },
     "Npcs.TileMenu.JumpToMod": {
       "en": "Jump to Mod",

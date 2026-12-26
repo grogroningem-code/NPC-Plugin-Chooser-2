@@ -1928,6 +1928,30 @@
       "en": "Is Not",
       "tr": "아님"
     },
+    "Enum.NpcKindFilterType.Follower": {
+      "en": "Followers",
+      "tr": "동료"
+    },
+    "Enum.NpcKindFilterType.Important": {
+      "en": "Important NPCs",
+      "tr": "중요"
+    },
+    "Enum.NpcKindFilterType.NotInGame": {
+      "en": "Not Found in World",
+      "tr": "월드에서 찾을 수 없음"
+    },
+    "Enum.NpcKindFilterType.Random": {
+      "en": "Random Spawns",
+      "tr": "무작위 생성"
+    },
+    "Enum.NpcKindFilterType.Template": {
+      "en": "Uses Another NPC's Face",
+      "tr": "다른 NPC의 얼굴 사용"
+    },
+    "Enum.NpcKindFilterType.Unimportant": {
+      "en": "Unimportant NPCs",
+      "tr": "일반"
+    },
     "Enum.NpcSearchType.ChosenInMod": {
       "en": "Chosen In Mod",
       "tr": "선택한 모드"
@@ -1939,6 +1963,10 @@
     "Enum.NpcSearchType.InAppearanceMod": {
       "en": "In Appearance Mod",
       "tr": "외형 모드 포함"
+    },
+    "Enum.NpcSearchType.NpcKind": {
+      "en": "NPC Kind",
+      "tr": "NPC 종류"
     },
     "Enum.NpcSearchType.SelectionState": {
       "en": "Selection State",
@@ -4888,6 +4916,10 @@
       "en": "Error hiding mod: {0}",
       "tr": "모드를 숨기는 중 오류가 발생했습니다: {0}"
     },
+    "Mugshots.Errors.JumpToFaceUser": {
+      "en": "Error jumping to NPC: {0}",
+      "tr": "오류(NPC로 이동): {0}"
+    },
     "Mugshots.Errors.JumpToMod": {
       "en": "Error jumping to mod: {0}",
       "tr": "모드로 이동하는 중 오류가 발생했습니다: {0}"
@@ -6053,12 +6085,12 @@
       "tr": "체크한 머그샷의 라이브 3D 타일 모드를 전환합니다 (1개 이상 선택 필요). 3D는 머그샷을 내장 3D 뷰포트로 바꾸고, 2D는 정적 머그샷으로 되돌립니다. 섞여 있는 선택에서는 버튼에 표시된 상태가 적용됩니다."
     },
     "Npcs.Nav.BackTooltip": {
-      "en": "Go to previously viewed NPC (Alt+Left)",
-      "tr": "이전에 본 NPC로 이동 (Alt+왼쪽)"
+      "en": "Go back (Alt+Left or the mouse's back button)",
+      "tr": "뒤로 이동 (Alt+Left 또는 마우스 뒤로 버튼)"
     },
     "Npcs.Nav.ForwardTooltip": {
-      "en": "Go to next viewed NPC (Alt+Right)",
-      "tr": "다음에 본 NPC로 이동 (Alt+오른쪽)"
+      "en": "Go forward (Alt+Right or the mouse's forward button)",
+      "tr": "앞으로 이동 (Alt+Right 또는 마우스 앞으로 버튼)"
     },
     "Npcs.Nav.NextTooltip": {
       "en": "Next NPC in list (Alt+Down)",
@@ -6271,6 +6303,14 @@
     "Npcs.Search.NotTooltip": {
       "en": "Unchecked: keep NPCs matching this filter.\nChecked: keep NPCs that do NOT match it.",
       "tr": "선택 해제: 이 필터와 일치하는 NPC를 남깁니다.\n선택: 이 필터와 일치하지 않는 NPC를 남깁니다."
+    },
+    "Npcs.Search.NpcKindSorting": {
+      "en": "Sorting NPCs...",
+      "tr": "NPC 분류 중..."
+    },
+    "Npcs.Search.NpcKindTooltip": {
+      "en": "Filter by NPC kind",
+      "tr": "NPC 종류로 필터링"
     },
     "Npcs.Search.RaceTooltip": {
       "en": "Filter by race Name or EditorID. Append ~ for an exact match (e.g. NordRace~).",
@@ -6496,6 +6536,14 @@
       "en": "Select this mugshot to apply this version of {0}'s appearance to {1}.",
       "tr": "이 머그샷을 선택하면 이 버전의 {0} 외형을 {1}에 적용합니다."
     },
+    "Npcs.Tile.UsedByTooltip": {
+      "en": "Used by {0}: {1}",
+      "tr": "{0}명이 사용 중: {1}"
+    },
+    "Npcs.Tile.UsedByTooltipOverflow": {
+      "en": "Used by {0}: {1}, and {2} more",
+      "tr": "{0}명이 사용 중: {1} 외 {2}명"
+    },
     "Npcs.TileMenu.AddToFavorites": {
       "en": "Add to Favorites",
       "tr": "즐겨찾기에 추가"
@@ -6519,6 +6567,10 @@
     "Npcs.TileMenu.HideAllFromThisMod": {
       "en": "Hide All From This Mod",
       "tr": "이 모드의 항목 모두 숨기기"
+    },
+    "Npcs.TileMenu.JumpToFaceUsers": {
+      "en": "Jump to NPC Using This Face ({0})",
+      "tr": "이 얼굴을 사용하는 NPC로 이동 ({0})"
     },
     "Npcs.TileMenu.JumpToMod": {
       "en": "Jump to Mod",

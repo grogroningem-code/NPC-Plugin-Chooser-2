@@ -1928,6 +1928,30 @@
       "en": "Is Not",
       "tr": "Ei ole"
     },
+    "Enum.NpcKindFilterType.Follower": {
+      "en": "Followers",
+      "tr": "Seuralainen"
+    },
+    "Enum.NpcKindFilterType.Important": {
+      "en": "Important NPCs",
+      "tr": "Tärkeä"
+    },
+    "Enum.NpcKindFilterType.NotInGame": {
+      "en": "Not Found in World",
+      "tr": "Ei löydy maailmasta"
+    },
+    "Enum.NpcKindFilterType.Random": {
+      "en": "Random Spawns",
+      "tr": "Satunnainen ilmestyminen"
+    },
+    "Enum.NpcKindFilterType.Template": {
+      "en": "Uses Another NPC's Face",
+      "tr": "Käyttää toisen NPC:n kasvoja"
+    },
+    "Enum.NpcKindFilterType.Unimportant": {
+      "en": "Unimportant NPCs",
+      "tr": "Epäolennainen"
+    },
     "Enum.NpcSearchType.ChosenInMod": {
       "en": "Chosen In Mod",
       "tr": "Valittu modissa"
@@ -1939,6 +1963,10 @@
     "Enum.NpcSearchType.InAppearanceMod": {
       "en": "In Appearance Mod",
       "tr": "Ulkonäkömodissa"
+    },
+    "Enum.NpcSearchType.NpcKind": {
+      "en": "NPC Kind",
+      "tr": "NPC-laji"
     },
     "Enum.NpcSearchType.SelectionState": {
       "en": "Selection State",
@@ -4888,6 +4916,10 @@
       "en": "Error hiding mod: {0}",
       "tr": "Virhe modin piilottamisessa: {0}"
     },
+    "Mugshots.Errors.JumpToFaceUser": {
+      "en": "Error jumping to NPC: {0}",
+      "tr": "Virhe siirryttäessä NPC:hen: {0}"
+    },
     "Mugshots.Errors.JumpToMod": {
       "en": "Error jumping to mod: {0}",
       "tr": "Virhe modiin siirtymisessä: {0}"
@@ -6053,12 +6085,12 @@
       "tr": "Vaihda 3D-ruututila valituille muotokuville (vaatii vähintään 1 valitun). 3D muuttaa ne upotetuiksi 3D-näkymiksi; 2D palauttaa ne staattisiksi muotokuviksi. Sekavalinnassa painike ottaa käyttöön näytetyn tilan."
     },
     "Npcs.Nav.BackTooltip": {
-      "en": "Go to previously viewed NPC (Alt+Left)",
-      "tr": "Siirry edelliseen katsottuun NPC:hen (Alt+Vasen)"
+      "en": "Go back (Alt+Left or the mouse's back button)",
+      "tr": "Takaisin (Alt+Vasen tai hiiren Takaisin-painike)"
     },
     "Npcs.Nav.ForwardTooltip": {
-      "en": "Go to next viewed NPC (Alt+Right)",
-      "tr": "Siirry seuraavaan katsottuun NPC:hen (Alt+Oikea)"
+      "en": "Go forward (Alt+Right or the mouse's forward button)",
+      "tr": "Eteenpäin (Alt+Oikea tai hiiren Eteenpäin-painike)"
     },
     "Npcs.Nav.NextTooltip": {
       "en": "Next NPC in list (Alt+Down)",
@@ -6271,6 +6303,14 @@
     "Npcs.Search.NotTooltip": {
       "en": "Unchecked: keep NPCs matching this filter.\nChecked: keep NPCs that do NOT match it.",
       "tr": "Ei valittu: säilytä tähän suodattimeen täsmäävät NPC:t.\nValittu: säilytä NPC:t, jotka EIVÄT täsmää siihen."
+    },
+    "Npcs.Search.NpcKindSorting": {
+      "en": "Sorting NPCs...",
+      "tr": "Lajitellaan NPC:itä..."
+    },
+    "Npcs.Search.NpcKindTooltip": {
+      "en": "Filter by NPC kind",
+      "tr": "Suodata NPC-lajin mukaan"
     },
     "Npcs.Search.RaceTooltip": {
       "en": "Filter by race Name or EditorID. Append ~ for an exact match (e.g. NordRace~).",
@@ -6496,6 +6536,14 @@
       "en": "Select this mugshot to apply this version of {0}'s appearance to {1}.",
       "tr": "Valitse tämä muotokuva ottaaksesi tämän version NPC:n {0} ulkonäöstä käyttöön NPC:lle {1}."
     },
+    "Npcs.Tile.UsedByTooltip": {
+      "en": "Used by {0}: {1}",
+      "tr": "Käyttäjinä {0}: {1}"
+    },
+    "Npcs.Tile.UsedByTooltipOverflow": {
+      "en": "Used by {0}: {1}, and {2} more",
+      "tr": "Käyttäjinä {0}: {1} ja {2} muuta"
+    },
     "Npcs.TileMenu.AddToFavorites": {
       "en": "Add to Favorites",
       "tr": "Lisää suosikkeihin"
@@ -6519,6 +6567,10 @@
     "Npcs.TileMenu.HideAllFromThisMod": {
       "en": "Hide All From This Mod",
       "tr": "Piilota kaikki tästä modista"
+    },
+    "Npcs.TileMenu.JumpToFaceUsers": {
+      "en": "Jump to NPC Using This Face ({0})",
+      "tr": "Siirry tätä kasvoa käyttävään NPC:hen ({0})"
     },
     "Npcs.TileMenu.JumpToMod": {
       "en": "Jump to Mod",

@@ -1928,6 +1928,30 @@
       "en": "Is Not",
       "tr": "Δεν είναι"
     },
+    "Enum.NpcKindFilterType.Follower": {
+      "en": "Followers",
+      "tr": "Ακόλουθος"
+    },
+    "Enum.NpcKindFilterType.Important": {
+      "en": "Important NPCs",
+      "tr": "Σημαντικός"
+    },
+    "Enum.NpcKindFilterType.NotInGame": {
+      "en": "Not Found in World",
+      "tr": "Δεν βρέθηκε στον κόσμο"
+    },
+    "Enum.NpcKindFilterType.Random": {
+      "en": "Random Spawns",
+      "tr": "Τυχαία εμφάνιση"
+    },
+    "Enum.NpcKindFilterType.Template": {
+      "en": "Uses Another NPC's Face",
+      "tr": "Χρησιμοποιεί το πρόσωπο άλλου NPC"
+    },
+    "Enum.NpcKindFilterType.Unimportant": {
+      "en": "Unimportant NPCs",
+      "tr": "Ασήμαντος"
+    },
     "Enum.NpcSearchType.ChosenInMod": {
       "en": "Chosen In Mod",
       "tr": "Επιλεγμένο στο mod"
@@ -1939,6 +1963,10 @@
     "Enum.NpcSearchType.InAppearanceMod": {
       "en": "In Appearance Mod",
       "tr": "Σε mod εμφάνισης"
+    },
+    "Enum.NpcSearchType.NpcKind": {
+      "en": "NPC Kind",
+      "tr": "Είδος NPC"
     },
     "Enum.NpcSearchType.SelectionState": {
       "en": "Selection State",
@@ -4888,6 +4916,10 @@
       "en": "Error hiding mod: {0}",
       "tr": "Σφάλμα κατά την απόκρυψη του mod: {0}"
     },
+    "Mugshots.Errors.JumpToFaceUser": {
+      "en": "Error jumping to NPC: {0}",
+      "tr": "Σφάλμα κατά τη μετάβαση στο NPC: {0}"
+    },
     "Mugshots.Errors.JumpToMod": {
       "en": "Error jumping to mod: {0}",
       "tr": "Σφάλμα κατά τη μετάβαση στο mod: {0}"
@@ -6053,12 +6085,12 @@
       "tr": "Εναλλαγή της λειτουργίας ζωντανού πλακιδίου 3D για τα επιλεγμένα πορτρέτα (απαιτείται 1+ επιλεγμένο). Το 3D τα μετατρέπει σε ενσωματωμένες προβολές 3D. Το 2D τα επαναφέρει σε στατικά πορτρέτα. Σε μικτή επιλογή το κουμπί εφαρμόζει την κατάσταση που εμφανίζει."
     },
     "Npcs.Nav.BackTooltip": {
-      "en": "Go to previously viewed NPC (Alt+Left)",
-      "tr": "Μετάβαση στο NPC που προβλήθηκε προηγουμένως (Alt+Αριστερό βέλος)"
+      "en": "Go back (Alt+Left or the mouse's back button)",
+      "tr": "Πίσω (Alt+Αριστερά ή το κουμπί επιστροφής του ποντικιού)"
     },
     "Npcs.Nav.ForwardTooltip": {
-      "en": "Go to next viewed NPC (Alt+Right)",
-      "tr": "Μετάβαση στο επόμενο NPC που προβλήθηκε (Alt+Δεξί βέλος)"
+      "en": "Go forward (Alt+Right or the mouse's forward button)",
+      "tr": "Μπροστά (Alt+Δεξιά ή το κουμπί προώθησης του ποντικιού)"
     },
     "Npcs.Nav.NextTooltip": {
       "en": "Next NPC in list (Alt+Down)",
@@ -6271,6 +6303,14 @@
     "Npcs.Search.NotTooltip": {
       "en": "Unchecked: keep NPCs matching this filter.\nChecked: keep NPCs that do NOT match it.",
       "tr": "Χωρίς σημάδι: διατηρούνται τα NPC που ταιριάζουν με αυτό το φίλτρο.\nΜε σημάδι: διατηρούνται τα NPC που ΔΕΝ ταιριάζουν."
+    },
+    "Npcs.Search.NpcKindSorting": {
+      "en": "Sorting NPCs...",
+      "tr": "Ταξινόμηση NPC..."
+    },
+    "Npcs.Search.NpcKindTooltip": {
+      "en": "Filter by NPC kind",
+      "tr": "Φιλτράρισμα κατά είδος NPC"
     },
     "Npcs.Search.RaceTooltip": {
       "en": "Filter by race Name or EditorID. Append ~ for an exact match (e.g. NordRace~).",
@@ -6496,6 +6536,14 @@
       "en": "Select this mugshot to apply this version of {0}'s appearance to {1}.",
       "tr": "Επιλέξτε αυτό το πορτρέτο για να εφαρμόσετε αυτή την εκδοχή της εμφάνισης του {0} στο {1}."
     },
+    "Npcs.Tile.UsedByTooltip": {
+      "en": "Used by {0}: {1}",
+      "tr": "Χρησιμοποιείται από {0}: {1}"
+    },
+    "Npcs.Tile.UsedByTooltipOverflow": {
+      "en": "Used by {0}: {1}, and {2} more",
+      "tr": "Χρησιμοποιείται από {0}: {1}, και {2} ακόμη"
+    },
     "Npcs.TileMenu.AddToFavorites": {
       "en": "Add to Favorites",
       "tr": "Προσθήκη στα αγαπημένα"
@@ -6519,6 +6567,10 @@
     "Npcs.TileMenu.HideAllFromThisMod": {
       "en": "Hide All From This Mod",
       "tr": "Απόκρυψη όλων από αυτό το mod"
+    },
+    "Npcs.TileMenu.JumpToFaceUsers": {
+      "en": "Jump to NPC Using This Face ({0})",
+      "tr": "Μετάβαση σε NPC που χρησιμοποιεί αυτό το πρόσωπο ({0})"
     },
     "Npcs.TileMenu.JumpToMod": {
       "en": "Jump to Mod",
